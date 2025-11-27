@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Beneficios de Tomar Agua</title>
+  <meta name="description" content="Página sencilla que explica los beneficios de beber agua, con consejos prácticos y una calculadora de hidratación.">
+  <style>
+    :root{--bg:#f6fbff;--card:#ffffff;--accent:#0ea5a4;--muted:#6b7280;--glass: rgba(255,255,255,0.6)}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eaf6f5);color:#0f172a;line-height:1.5}
+    header{padding:2rem 1rem;text-align:center}
+    .container{max-width:900px;margin:0 auto;padding:0 1rem}
+    .hero{display:grid;grid-template-columns:1fr;gap:1rem;align-items:center}
+    h1{font-size:clamp(1.6rem,3vw,2.4rem);margin:0;color:#064e52}
+    p.lead{margin-top:.5rem;color:var(--muted)}
+    .card{background:var(--card);border-radius:16px;padding:1.25rem;box-shadow:0 6px 20px rgba(6,78,82,0.06);margin-top:1rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+    .benefit{padding:1rem;border-radius:12px;background:linear-gradient(180deg,rgba(14,165,164,0.04),transparent);min-height:110px}
+    .benefit h3{margin:0 0 .5rem;font-size:1.05rem;color:#064e52}
+    .benefit p{margin:0;color:var(--muted);font-size:.95rem}
+    .tips{display:flex;flex-direction:column;gap:.75rem}
+    ul{padding-left:1.1rem}
+    footer{text-align:center;padding:2rem 1rem;color:var(--muted);font-size:.9rem}
+    .calc-row{display:flex;gap:.5rem;align-items:center}
+    input[type=number],select{padding:.5rem;border-radius:8px;border:1px solid #e6eef0;background:transparent;width:100%}
+    button{background:var(--accent);color:white;padding:.6rem .9rem;border-radius:10px;border:0;cursor:pointer}
+    .result{font-weight:700;color:#064e52}
+    @media(min-width:720px){.hero{grid-template-columns:1fr 360px}}
+    .water-illustration{display:flex;align-items:center;justify-content:center}
+    .pill{display:inline-block;padding:.25rem .6rem;border-radius:999px;background:#ecfeff;border:1px solid rgba(14,165,164,0.12);font-size:.85rem}
+    .faq{margin-top:1rem}
+    .faq details{margin-bottom:.6rem}
+    small{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="hero">
+      <div>
+        <h1>Beneficios de tomar agua</h1>
+        <p class="lead">Una guía simple y práctica sobre por qué mantenerte hidratado mejora tu salud, energía y concentración.</p>
+        <div class="card">
+          <h2 style="margin-top:0">¿Por qué es importante?</h2>
+          <p style="color:var(--muted)">El agua es esencial para casi todas las funciones del cuerpo: transporte de nutrientes, regulación de la temperatura, eliminación de desechos y lubricación de articulaciones. Beber suficiente agua ayuda a tu organismo a trabajar mejor.</p>
+          <div style="margin-top:1rem" class="grid">
+            <div class="benefit">
+              <h3>Mejora la digestión</h3>
+              <p>Facilita la absorción de nutrientes y evita el estreñimiento.</p>
+            </div>
+            <div class="benefit">
+              <h3>Aumenta la energía</h3>
+              <p>La deshidratación leve puede causar cansancio y falta de concentración.</p>
+            </div>
+            <div class="benefit">
+              <h3>Piel más saludable</h3>
+              <p>Contribuye a una piel más hidratada y con mejor aspecto.</p>
+            </div>
+            <div class="benefit">
+              <h3>Regula la temperatura</h3>
+              <p>Ayuda a mantener tu cuerpo fresco cuando hace calor o durante el ejercicio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="water-illustration card">
+        <div style="text-align:center">
+          <div style="width:140px;height:220px;margin:0 auto;position:relative">
+            <!-- simple water bottle SVG -->
+            <svg viewBox="0 0 120 200" width="120" height="200" aria-hidden="true">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#cfffff" stop-opacity="0.9"/>
+                  <stop offset="100%" stop-color="#aef3ef" stop-opacity="0.9"/>
+                </linearGradient>
+              </defs>
+              <rect x="28" y="10" width="64" height="20" rx="6" fill="#e6fbfb" stroke="#bfeeea"/>
+              <path d="M34 30 q-6 40 0 120 a12 12 0 0 0 12 12 h28 a12 12 0 0 0 12 -12 q6 -80 0 -120z" fill="url(#g1)" stroke="#9eeae4"/>
+              <circle cx="60" cy="120" r="30" fill="rgba(255,255,255,0.25)"/>
+            </svg>
+          </div>
+          <p style="margin:.6rem 0 0"><span class="pill">Tip</span></p>
+          <p style="margin:.3rem 0 0;color:var(--muted);font-size:.95rem">Lleva una botella reutilizable para beber a lo largo del día.</p>
+        </div>
+
+        <div style="margin-top:1rem">
+          <div class="card" style="background:transparent;box-shadow:none;padding:0">
+            <h3 style="margin:.2rem 0">Calculadora rápida</h3>
+            <p style="margin:.2rem 0 .6rem;color:var(--muted);font-size:.9rem">Introduce tu peso y actividad para ver una recomendación diaria aproximada.</p>
+            <div class="calc-row">
+              <label style="width:38%;font-size:.9rem">Peso (kg)</label>
+              <input id="peso" type="number" min="20" max="300" value="70" aria-label="peso en kilogramos">
+            </div>
+            <div class="calc-row" style="margin-top:.5rem">
+              <label style="width:38%;font-size:.9rem">Actividad</label>
+              <select id="actividad" aria-label="nivel de actividad">
+                <option value="1">Baja (sedentario)</option>
+                <option value="1.2" selected>Moderada (caminar, tareas)</option>
+                <option value="1.4">Alta (ejercicio regular)</option>
+              </select>
+            </div>
+            <div style="margin-top:.6rem;display:flex;gap:.5rem">
+              <button id="calcular">Calcular</button>
+              <button id="reset" type="button">Reiniciar</button>
+            </div>
+            <p style="margin-top:.6rem">Recomendación: <span class="result" id="resultado">—</span> litros/día</p>
+            <small>Estimación aproximada. Consulta a un profesional para recomendaciones personalizadas.</small>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="card faq">
+      <h2 style="margin-top:0">Consejos prácticos</h2>
+      <div class="tips">
+        <ul>
+          <li>Empieza el día con un vaso de agua al despertar.</li>
+          <li>Usa una alarma o app que recuerde beber cada 1-2 horas si tiendes a olvidarlo.</li>
+          <li>Si tienes sed, ya estás parcialmente deshidratado: bebe antes de llegar a ese punto.</li>
+          <li>Prefiere agua sobre bebidas azucaradas; las bebidas con cafeína también cuentan, pero agua es lo ideal.</li>
+        </ul>
+      </div>
+
+      <h2 style="margin-top:1rem">Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Cuánta agua debo tomar exactamente?</summary>
+        <p style="margin:.5rem 0;color:var(--muted)">No existe una cifra universal: varía según peso, clima, actividad y salud. La calculadora de esta página da una guía aproximada.</p>
+      </details>
+      <details>
+        <summary>¿El agua salada sirve para hidratar?</summary>
+        <p style="margin:.5rem 0;color:var(--muted)">No. El agua salada puede deshidratar. Solo el agua potable y segura debe usarse para beber.</p>
+      </details>
+      <details>
+        <summary>¿Beber demasiada agua puede ser malo?</summary>
+        <p style="margin:.5rem 0;color:var(--muted)">En casos extremos, el exceso puede causar desequilibrios electrolíticos. Para la mayoría de personas, seguir recomendaciones razonables es seguro.</p>
+      </details>
+    </div>
+
+    <footer style="margin-top:1rem" class="container">
+      <small>Creado para fines educativos — contenido general. © 2025</small>
+    </footer>
+  </header>
+
+  <script>
+    function calcular() {
+      const peso = Number(document.getElementById('peso').value) || 0;
+      const factor = Number(document.getElementById('actividad').value) || 1.0;
+      // Regla simple: 35 ml por kg por día como base
+      const mlBase = 35 * peso; // ml
+      const mlAjustado = mlBase * factor;
+      const litros = Math.round((mlAjustado / 1000) * 10) / 10; // 1 decimal
+      document.getElementById('resultado').textContent = isFinite(litros) && litros>0 ? litros : '—';
+    }
+    document.getElementById('calcular').addEventListener('click', calcular);
+    document.getElementById('reset').addEventListener('click', ()=>{
+      document.getElementById('peso').value = 70; document.getElementById('actividad').value = 1.2; document.getElementById('resultado').textContent = '—';
+    });
+    // calcular al cargar
+    window.addEventListener('load', calcular);
+  </script>
+</body>
+</html>
